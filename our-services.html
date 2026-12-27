@@ -112,6 +112,8 @@
   tbody td.price b { font-size: 1.1rem; font-weight: 800; }
   tbody td.price a.ask { color: var(--navy); font-weight: 800; text-decoration: underline; text-decoration-color: var(--yellow); text-decoration-thickness: 2px; text-underline-offset: 3px; }
   tbody td.price a.ask:hover { color: #000; }
+  tbody td.price .or-email { font-size: 0.9rem; color: var(--muted); margin-left: 4px; }
+  tbody td.price .or-email a { color: var(--navy); font-weight: 700; }
 
   .note { margin: 10px 0 16px; font-weight: 700; color: var(--navy); font-size: 0.85rem; }
 
@@ -204,6 +206,15 @@
   .site-nav a { color: var(--navy); font-weight: 700; font-size: 1rem; text-decoration: none; padding: 4px 0; border-bottom: 2px solid transparent; }
   .site-nav a:hover, .site-nav a[aria-current="page"] { border-bottom-color: var(--yellow); }
   @media (min-width: 721px) { .site-header .bar { padding: 14px 20px; } }
+
+  /* Email alternative link (WhatsApp stays the main button) */
+  .alt { margin: 10px 0 0; font-size: 1rem; color: var(--muted); }
+  .alt a { color: var(--navy); font-weight: 700; text-decoration: underline; text-decoration-color: var(--yellow); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  .alt a:hover { color: #000; }
+  .hero .alt { color: #C9D2EA; margin-top: 14px; }
+  .hero .alt a { color: #fff; }
+  .hero .alt a:hover { color: var(--yellow); }
+  @media (min-width: 721px) { .btn + .alt { display: inline-block; margin: 0 0 0 16px; } }
 </style>
 </head>
 <body>
@@ -277,7 +288,7 @@
           <tr>
             <th scope="row">Product</th>
             <td class="ex" data-label="Example">Product stocks, boxes, exhibition materials</td>
-            <td class="price" data-label="Price"><span><a class="ask" target="_blank" rel="noopener" href="https://wa.me/6285281382601?text=Hi%20Drop%20%26%20Go%2C%20I%20would%20like%20a%20quote%20for%20product%20storage.">Ask on WhatsApp</a></span></td>
+            <td class="price" data-label="Price"><span><a class="ask" target="_blank" rel="noopener" href="https://wa.me/6285281382601?text=Hi%20Drop%20%26%20Go%2C%20I%20would%20like%20a%20quote%20for%20product%20storage.">Ask on WhatsApp</a> <small class="or-email">or <a href="mailto:dropgo45@gmail.com?subject=Product%20storage%20quote">email</a></small></span></td>
           </tr>
         </tbody>
       </table>
@@ -292,6 +303,7 @@
          href="https://wa.me/6285281382601?text=Hi%20Drop%20%26%20Go%2C%20I%20would%20like%20to%20book%20storage.">
         Book Storage on WhatsApp
       </a>
+      <p class="alt">Prefer email? <a href="mailto:dropgo45@gmail.com?subject=Storage%20booking">Ask through email</a></p>
     </div>
   </div>
 
@@ -336,6 +348,7 @@
          href="https://wa.me/6285281382601?text=Hi%20Drop%20%26%20Go%2C%20I%20would%20like%20a%20quote%20for%20pickup%20and%20delivery.">
         Get a Quote on WhatsApp
       </a>
+      <p class="alt">Prefer email? <a href="mailto:dropgo45@gmail.com?subject=Pickup%20and%20delivery%20quote">Ask through email</a></p>
     </div>
   </div>
 </section>
@@ -351,7 +364,8 @@
       </div>
       <div>
         <h6>Contact</h6>
-        <p>+62 852 8138 2601</p>
+        <p>WhatsApp: <a href="https://wa.me/6285281382601" target="_blank" rel="noopener">+62 852 8138 2601</a></p>
+        <p>Email: <a href="mailto:dropgo45@gmail.com">dropgo45@gmail.com</a></p>
       </div>
     </div>
     <div class="footer-bottom">&copy; 2026 Drop &amp; Go. All rights reserved.</div>

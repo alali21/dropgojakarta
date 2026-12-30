@@ -37,12 +37,13 @@
     --muted: #5B6478;
     --line: #D9DEEA;
     --tint: #F3F5FA;
+    --bg: #FFF8E8; /* pastel cream page background */
   }
   * { box-sizing: border-box; }
   /* Base text size: 12px on mobile (1rem = 12px), 15px on desktop */
-  html { font-size: 12px; background: #fff; }
+  html { font-size: 12px; background: var(--bg); }
   body {
-    margin: 0; background: #fff;
+    margin: 0; background: var(--bg);
     font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
     color: var(--ink);
     line-height: 1.5;

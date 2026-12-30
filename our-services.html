@@ -206,6 +206,7 @@
   @media (min-width: 721px) { .site-nav { gap: 20px; } }
   .site-nav a { color: var(--navy); font-weight: 700; font-size: 1rem; text-decoration: none; padding: 4px 0; border-bottom: 2px solid transparent; }
   .site-nav a:hover, .site-nav a[aria-current="page"] { border-bottom-color: var(--yellow); }
+  @media (max-width: 720px) { .site-header .bar { flex-wrap: wrap; row-gap: 6px; } .site-nav { width: 100%; justify-content: space-between; } }
   @media (min-width: 721px) { .site-header .bar { padding: 14px 20px; } }
 
   /* Email alternative link (WhatsApp stays the main button) */
@@ -225,6 +226,7 @@
     <nav class="site-nav" aria-label="Main">
       <a href="/">Home</a>
       <a href="/our-services" aria-current="page">Services and Prices</a>
+      <a href="/how-to-get-here">How to Get Here</a>
     </nav>
   </div>
 </header>
@@ -367,6 +369,7 @@
         <h6>Location and hours</h6>
         <p>Pejambon V, Gambir, Jakarta</p>
         <p>Open daily, 7am to 11pm</p>
+        <p><a href="/how-to-get-here">How to get here</a></p>
       </div>
       <div>
         <h6>Contact</h6>
